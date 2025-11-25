@@ -94,7 +94,7 @@ function LoginForm() {
             </form>
 
             <div className="register-link">
-              Don't have an account?{" "}
+              Don&apos;t have an account?{" "}
               <Link href="/register">Create one here</Link>
             </div>
           </div>

@@ -4,6 +4,7 @@ import React, { useState, useEffect, useMemo } from "react";
 import { useSession, signOut } from "next-auth/react";
 import Link from "next/link";
 import "./page.css";
+import Image from "next/image";
 
 export default function Page() {
   const { data: session, status } = useSession();
