@@ -1,26 +1,86 @@
-@import "tailwindcss";
+/* Bookworms Login Page Styles */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Global background */
+.bookworms-container {
+  max-width: 420px;
+  margin: 3rem auto;
+  background: #ffffff;
+  padding: 2.2rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  font-family: "Inter", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Bookworms Brand */
+.bookworms-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3a2e65;
+  margin-bottom: 1.6rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Error message */
+.error-message {
+  color: #d62828;
+  background: #ffe5e5;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  text-align: center;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Labels */
+.bookworms-label {
+  display: block;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 0.35rem;
+}
+
+/* Input fields */
+.bookworms-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.25s ease;
+}
+
+.bookworms-input:focus {
+  outline: none;
+  border-color: #6a4de0;
+}
+
+/* Button */
+.bookworms-btn {
+  width: 100%;
+  padding: 0.85rem;
+  background: #6a4de0;
+  color: white;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.bookworms-btn:hover {
+  background: #5b3dcc;
+}
+
+/* Link */
+.bookworms-link {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  color: #6a4de0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bookworms-link:hover {
+  text-decoration: underline;
 }
