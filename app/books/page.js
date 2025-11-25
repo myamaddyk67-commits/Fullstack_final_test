@@ -141,7 +141,7 @@ export default function Page() {
           {/* Show user info and role */}
           {session?.user && (
             <>
-              <span className="user-info" style={{ marginRight: '1rem' }}>
+              <span className="user-info" style={{ marginRight: '1rem', color: 'white' }}>
                 {session.user.email} {isAdmin && <strong>(Admin)</strong>}
               </span>
               
@@ -155,8 +155,10 @@ export default function Page() {
                   backgroundColor: '#dc3545',
                   color: 'white',
                   border: 'none',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
+                  borderRadius: '10px',
+                  cursor: 'pointer',
+                  fontWeight: '600',
+                  transition: 'all 0.3s ease'
                 }}
               >
                 🚪 Log Out
@@ -243,7 +245,22 @@ export default function Page() {
           pageSlice.map((item) => (
             <article className="book-card" key={item.id || item.title} role="listitem">
               <div className="cover-wrap">
-                <img src={safeCover(item)} alt={item.title || "Book cover"} loading="lazy" />
+                <Image 
+                  src={safeCover(item)} 
+                  alt={item.title || "Book cover"} 
+                  width={180}
+                  height={240}
+                  style={{
+                    width: "100%",
+                    maxWidth: "180px",
+                    height: "240px",
+                    objectFit: "cover",
+                    borderRadius: "10px",
+                    boxShadow: "0 8px 26px rgba(11,12,15,0.08)"
+                  }}
+                  loading="lazy"
+                  unoptimized={safeCover(item).startsWith('http')}
+                />
               </div>
 
               <h3 className="book-title">{item.title}</h3>
