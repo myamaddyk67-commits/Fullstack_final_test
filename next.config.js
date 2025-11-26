@@ -5,26 +5,14 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'covers.openlibrary.org',
-        port: '',
-        pathname: '/**',
       },
       {
         protocol: 'https',
-        hostname: '*.googleapis.com',
-        port: '',
-        pathname: '/**',
+        hostname: 'ia800404.us.archive.org',
       },
       {
         protocol: 'https',
-        hostname: 'images.unsplash.com',
-        port: '',
-        pathname: '/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'via.placeholder.com',
-        port: '',
-        pathname: '/**',
+        hostname: '**.archive.org', // This allows all archive.org subdomains
       },
     ],
   },

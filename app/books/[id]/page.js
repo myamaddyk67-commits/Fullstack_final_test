@@ -3,7 +3,6 @@ import React, { useState, useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { useSession } from "next-auth/react";
 import Link from "next/link";
-import Image from "next/image";
 
 export default function BookPage() {
   const { id } = useParams();
@@ -139,21 +138,20 @@ export default function BookPage() {
       <div style={{ display: "flex", gap: "2rem", flexWrap: "wrap" }}>
         {/* Book Cover */}
         <div style={{ flex: "0 0 300px" }}>
-         {book.cover_image && (
-  <Image 
-    src={book.cover_image} 
-    alt={book.title} 
-    width={300}
-    height={400}
-    style={{ 
-      width: "100%", 
-      height: "auto",
-      borderRadius: "12px",
-      boxShadow: "0 8px 26px rgba(0,0,0,0.15)"
-    }}
-    priority
-  />
-)}
+          {book.cover_image && (
+            <img
+              src={book.cover_image} 
+              alt={book.title} 
+              width={300}
+              height={400}
+              style={{ 
+                width: "100%", 
+                height: "auto",
+                borderRadius: "12px",
+                boxShadow: "0 8px 26px rgba(0,0,0,0.15)"
+              }}
+            />
+          )}
         </div>
 
         {/* Book Details */}
